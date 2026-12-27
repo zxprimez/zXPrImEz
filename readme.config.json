@@ -52,72 +52,84 @@
   },
   "layout": [
     {
-      "id": "r11au28rgk",
+      "id": "rsa784tw12",
       "align": "center",
       "blocks": [
         {
-          "id": "terminal",
-          "type": "terminal",
+          "id": "about",
+          "type": "about",
           "options": {
-            "title": "",
-            "prompt": "arrow",
-            "cwd": "~",
-            "commands": [
-              {
-                "cmd": "whoami",
-                "output": "{b}{name|lower}{/}{?{m} — {role|lower}?}{?{m} @ {a}{b}{company}?}"
-              },
-              {
-                "cmd": "cat profile.json",
-                "output": "{m}{ {a}\"login\"{m}: {s}\"{login}\"{m}{?, {a}\"based\"{m}: {s}\"{city}\"?}{?{m}, {a}\"pronouns\"{m}: {s}\"{pronouns}\"?}{?{m}, {a}\"age\"{m}: {n}{age}?}{m},\n{m}  {a}\"repos\"{m}: {n}{repos}{m}, {a}\"followers\"{m}: {n}{followers}{m}, {a}\"streak\"{m}: {n}{streak}{m}, {a}\"coffee\"{m}: {n}Infinity{m} }"
-              },
-              {
-                "cmd": "uptime",
-                "output": "{?{m}up {n}{b}{uptime_days}{/}{m} days  ·  ?}{?{t}{uptime_note}{m}  ·  ?}{m}{year} is {t}{year_pct}%{m} done"
-              },
-              {
-                "cmd": "ls ~/stack",
-                "output": "{stack}"
-              }
-            ],
-            "stack": [
-              "typescript",
-              "react",
-              "node",
-              "python",
-              "go",
-              "docker",
-              "k8s",
-              "postgres",
-              "aws"
-            ],
-            "name": "Mona Octocat",
-            "role": "Design and Creative Work",
-            "company": "",
+            "label": "about me",
+            "name": "",
             "pronouns": "",
-            "birthday": "",
-            "chrome": true,
-            "statusBar": true,
-            "tab": "[{login}] 0:zsh*",
-            "status": "git:main  ·  {followers} followers  ·  {clock}"
+            "roles": [],
+            "bio": "",
+            "company": "",
+            "layout": "left",
+            "monogram": true,
+            "chips": true,
+            "extraChips": [
+              "Open to collaborations"
+            ]
           }
         }
       ]
     },
     {
-      "id": "r11au6ymgl",
+      "id": "rrcrk75ao",
       "align": "center",
       "blocks": [
         {
-          "id": "contrib",
-          "type": "contrib",
+          "id": "pulse",
+          "type": "pulse",
           "options": {
-            "label": "contributions · last 12 months",
-            "shape": "square",
-            "weekly": true,
-            "callout": true,
-            "beam": true,
-            "legend": true
+            "days": "90",
+            "label": "heartbeat · last {days} days",
+            "bpm": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "rssvo5821b",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "stack",
+          "type": "stack",
+          "options": {
+            "label": "tech stack · orbit",
+            "emblem": "github",
+            "legend": true,
+            "rings": [
+              {
+                "label": "Languages",
+                "icons": [
+                  "typescript",
+                  "python",
+                  "go"
+                ]
+              },
+              {
+                "label": "Frameworks",
+                "icons": [
+                  "react",
+                  "nextjs",
+                  "nodejs",
+                  "tailwindcss"
+                ]
+              },
+              {
+                "label": "Infra & data",
+                "icons": [
+                  "docker",
+                  "kubernetes",
+                  "aws",
+                  "postgresql",
+                  "githubactions"
+                ]
+              }
+            ]
           }
         }
       ]
