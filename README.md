@@ -6,11 +6,15 @@
 -->
 
 <p align="center">
-<a href="https://github.com/zxprimez"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/terminal-light.svg"><img alt="terminal session for Mona Octocat" src="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/terminal-dark.svg" width="100%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/about-light.svg"><img alt="About Leon: ok" src="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/about-dark.svg" width="100%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/contrib-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/contrib-light.svg"><img alt="animated contribution graph" src="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/contrib-dark.svg" width="100%"></picture>
+<a href="https://github.com/zxprimez"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/pulse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/pulse-light.svg"><img alt="contribution heartbeat over the last 90 days" src="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/pulse-dark.svg" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/stack-light.svg"><img alt="tech stack: TypeScript, Python, Go, React, Next.js, Node.js, Tailwind CSS, Docker, Kubernetes, AWS, PostgreSQL, GitHub Actions" src="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/stack-dark.svg" width="100%"></picture>
 </p>
 
 <p align="center">
