@@ -6,7 +6,7 @@
 -->
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/about-light.svg"><img alt="About Leon: ok" src="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/about-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/about-light.svg"><img alt="About Leon" src="https://raw.githubusercontent.com/zxprimez/zXPrImEz/readme-studio/about-dark.svg" width="100%"></picture>
 </p>
 
 <p align="center">
